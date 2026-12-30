@@ -1,0 +1,16 @@
+{
+  "name": "ives",
+  "displayName": "Ives Inteligência Jurídica",
+  "version": "1.0.0",
+  "description": "Jurisprudência, súmulas, temas e leis do Brasil para advogados, gabinetes e assessorias. Pesquisa julgados e lê a decisão, consulta a lei na redação da data do fato, confere citações, minuta peças e decisões e explica o caso ao cliente.",
+  "author": { "name": "Ives", "email": "contato@ives.ia.br", "url": "https://ives.ia.br" },
+  "homepage": "https://ives.ia.br",
+  "repository": "https://github.com/Ives-Inteligencia-Juridica/ives",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["direito", "jurisprudencia", "legislacao", "advocacia", "brasil"],
+  "icon": "./assets/icone.png",
+  "documentationUrl": "https://ives.ia.br/instalar",
+  "supportUrl": "https://ives.ia.br/instalar",
+  "privacyPolicyUrl": "https://ives.ia.br/privacidade",
+  "termsOfServiceUrl": "https://ives.ia.br/termos"
+}

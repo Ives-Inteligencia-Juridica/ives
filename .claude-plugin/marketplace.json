@@ -1,0 +1,8 @@
+{
+  "name": "ives",
+  "description": "O plugin do Ives Inteligência Jurídica.",
+  "owner": { "name": "Ives", "email": "contato@ives.ia.br" },
+  "plugins": [
+    { "name": "ives", "source": "./", "description": "Jurisprudência, súmulas, temas e leis do Brasil para advogados, gabinetes e assessorias." }
+  ]
+}
