@@ -19,6 +19,10 @@ há algo que a advogada quer ou não quer dizer agora.
 
 ## A explicação
 
+- **O que o cliente tem de fazer, ou não fazer, já** vem logo depois da resposta, com o dia e o motivo ("entregue o atestado à empresa até quinta e guarde o
+  recibo: sem ele, a falta vira desconto"). Inclua as provas e os papéis que só ele tem e o que a advogada precisa saber dele.
+- **O risco se conta.** Se a decisão ou a prova aponta contra o cliente, ou se o próximo passo pode ajudar ou atrapalhar, diga isso com
+  clareza e sem susto. A boa notícia sem o risco engana.
 - **Abra pela visão geral**: qual é o conflito, em que pé está, o que já foi decidido e o que está em aberto. Depois
   aprofunde, na ordem que melhor faz entender o problema de hoje, não na ordem dos autos.
 - **Explique as razões**, não só os resultados: por que a outra parte pede o que pede, por que o juiz decidiu como

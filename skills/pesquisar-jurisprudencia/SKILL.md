@@ -30,7 +30,9 @@ ferramenta, filtro ou campo.
    ramo e o STF; o tribunal do caso para IRDR e IAC) traz súmulas e temas com questão, tese, situação e suspensões; a
    busca é por palavras, todas exigidas, na questão e na tese, que são textos de poucas linhas: uma ou duas ideias, cada uma com as
    variantes entre parênteses (`(perícia OR pericial OR laudo) obstáculo`, `fiduciária (leilão OR purga OR purgada)`). Vazio com três
-   palavras não diz que não há tema: tire uma e repita. Com `referencias`, até 20 numa consulta (`"Tema 1.046/STF"`,
+   palavras não diz que não há tema: tire uma e repita. Faça mais de uma busca: uma pelo instituto (`legitimidade passiva condomínio`), outra
+   pelo fato, pelo contrato ou pelo produto que deu o conflito (`"multipropriedade"`). Antes de dizer que não há tema nem suspensão, procure também em
+   `buscar_julgados`, no superior, as palavras da questão com `(afetação OR afetado OR sobrestamento OR repetitivo)`. Com `referencias`, até 20 numa consulta (`"Tema 1.046/STF"`,
    `"Súmula 435/STJ"`, `"IRDR 12/TJSP"`); `tribunais` não vale com `referencias`. Número sem tribunal é erro: o mesmo
    número existe em tribunais diferentes. O que não cabe vem por `proximo_cursor`.
    - Confira a `questao` contra a do caso; questão parecida não é a mesma questão.
@@ -185,8 +187,16 @@ Diga isso ao usuário, para que uma citação verdadeira e antiga não pareça f
 
 - `ler_julgado` com o `id` entrega o julgado inteiro, na ordem e com os títulos do original. **Leia-o todo antes de citá-lo ou de contar com ele.**
   O muito longo vem em páginas: enquanto houver `aviso`, falta texto; peça a próxima com `pagina`.
-- Fundamento adotado não é alegação de parte, transcrição de outro julgado nem voto vencido. O texto diz de quem é cada fala (a linha de quem fala, o
-  título "VOTO VENCIDO" ou "VOTO-VISTA" quando a fonte o escreve), e o fim, quem venceu.
+- **De quem é a frase.** Antes de escrever "o tribunal decidiu", volte ao ponto do texto de onde a frase saiu e veja quem fala ali. O texto diz
+  (a linha de quem fala, o título "VOTO VENCIDO" ou "VOTO-VISTA" quando a fonte o escreve), e o fim, quem venceu. Só o voto que prevaleceu
+  e o dispositivo são do julgado. O resto se atribui a quem disse:
+  - **voto vencido:** "ficou vencido o relator, para quem…", nunca "o tribunal entendeu";
+  - **outro julgado transcrito no voto:** o que está na ementa transcrita foi decidido por ele, e não por quem o transcreve. Localize-o
+    (`conferir_citacoes`), leia-o e cite-o; sem ler, escreva "citado no" e o julgado que você leu;
+  - **relatório:** o que a parte alegou, ou o que o acórdão recorrido disse.
+- **O desfecho com a palavra do dispositivo.** "Não conheceu", "negou provimento", "proveu em parte": copie. Negar provimento ao agravo não é
+  confirmar a validade do que se discutia no fundo.
+- **Entre aspas, só o que foi copiado.** Corte se marca com `[…]`; mudou uma palavra, tire as aspas.
 - `integral: false`: a fonte só deu a ementa; o voto não está no acervo.
 - Julgado que cita súmula ou tema: antes de citá-lo pela tese, veja o precedente em `consultar_precedentes` (a situação e
   as suspensões de hoje, como a fonte as publica).

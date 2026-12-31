@@ -1,7 +1,7 @@
 {
   "name": "ives",
   "displayName": "Ives Inteligência Jurídica",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Jurisprudência, súmulas, temas e leis do Brasil para advogados, gabinetes e assessorias. Pesquisa julgados e lê a decisão, consulta a lei na redação da data do fato, confere citações, minuta peças e decisões e explica o caso ao cliente.",
   "author": { "name": "Ives", "email": "contato@ives.ia.br", "url": "https://ives.ia.br" },
   "homepage": "https://ives.ia.br",
