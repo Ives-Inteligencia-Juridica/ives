@@ -52,7 +52,9 @@ ferramenta, filtro ou campo.
      ler, `conferir_citacoes` com a chave (ou o rótulo) e o tribunal acha o `julgado` ou lista os `julgados` do processo;
      `ler_julgado` abre pelo `id`. `nao_esta_no_acervo`: use a `url_oficial`.
    - `nao_consta_no_cadastro` vem com `cadastro_em`, o dia da cópia do cadastro oficial: não prova que o precedente não
-     existe.
+     existe. `nao_reconhecida`: corrija a referência pelo `aviso` (falta o tribunal, ou não é precedente) e peça de novo.
+   - **Súmula de TJ, TRF ou TRT com `aviso`:** a situação é a do cadastro nacional, que atrasa. Não a dê como vigente: procure em `buscar_julgados`, no próprio
+     tribunal, `"súmula N" (cancelada OR cancelamento OR revogada OR revogação)`, e diga à pessoa que confira na lista do tribunal antes de usar.
 3. **Veja a distribuição antes de ler.** `buscar_julgados` com `limite: 0` devolve só a contagem exata do tribunal (`total`,
    `por_ano`, `por_tipo`): julgados com todos os termos. O órgão julgador é filtro (`orgao`, com os nomes
    exatos de `por_orgao`) só no tribunal que tem o órgão no acervo (nos outros a busca é recusada e diz por quê), e `sem_orgao`
@@ -82,7 +84,7 @@ decretos legislativos a que essas normas remetem; estes se pedem com o ano, `"De
 texto como o Planalto o publica e as redações anteriores de cada dispositivo. Estaduais e municipais não estão. Lei
 citada de memória não é fonte conferida: leia-a.
 
-- **Pelo nome, como se escreve na peça.** `ler_lei` com `referencias` (até 10 por chamada, uma consulta):
+- **Pelo nome, como se escreve na peça.** `ler_lei` com `referencias` (até 20 por chamada, uma consulta):
   `"CDC art. 14 § 3º"`, `"art. 7º, parágrafo único, da LC 150"`, `"arts. 186 e 927 do CC"`, ou a `chave` de uma resposta
   (`L8078.1990:art14:par3`). Só a norma (`"LC 150"`) traz o texto, ou o sumário quando é longa. Referência ilegível, sem
   a norma, com nome que o servidor não conhece ou que serve a mais de uma norma volta como erro, com o formato ou as
@@ -90,7 +92,7 @@ citada de memória não é fonte conferida: leia-a.
 - **A data é do caso.** `data` é obrigatória: AAAA-MM-DD ou `"hoje"`. A redação que vale é a que produzia efeitos no
   dia que o caso pede (o do fato, em regra), não a de hoje. Escolher essa data é juízo seu; o servidor serve qualquer
   uma e não a escolhe. Se a peça não diz a data, tire-a dos autos ou pergunte; não presuma.
-- **O que volta.** `status`: `achou`; `nao_encontrado` (a norma ou o dispositivo não está no acervo: não prova que não
+- **O que volta.** `status`: `achou`; `nao_reconhecida` (não é lei, ou serve a mais de uma: corrija pelo `aviso` e peça de novo); `nao_encontrado` (a norma ou o dispositivo não está no acervo: não prova que não
   exista); `fora_da_vigencia` (a data cai antes do início ou depois do fim da norma, as duas datas certas; o servidor
   não troca de norma sozinho: o art. 85 do CPC/2015 não é o do CPC/1973); `nao_existia_na_data` (a norma vigia, mas o
   dispositivo pedido não existia no dia: um § ou inciso incluído por lei posterior; `redacao_mais_proxima` traz a primeira
@@ -224,6 +226,8 @@ O mesmo processo gera julgados de peso muito diferente, e é o dispositivo que d
   quando o ponto foi decidido neles.
 - **Repetitivo, repercussão geral, IRDR, IAC e embargos de divergência** uniformizam: pesam mais que o julgado comum
   de turma.
+- No STF e no STJ a `referencia` traz o recurso interno que a fonte declara: "acórdão em embargos de declaração, REsp 1.234.567" se cita "EDcl no
+  REsp 1.234.567", e não é o acórdão do mérito.
 - Na citação, escreva a classe do julgado como o cabeçalho a dá ("AgInt no AREsp 2.004.684/SP"): é o que permite à
   outra parte e ao juiz ver o peso.
 

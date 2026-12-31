@@ -50,6 +50,7 @@ A resposta, por citação, tem `status`:
   os mais recentes primeiro, até 10, e `mais` conta os que ficaram fora: para chegar neles, repita com a data do julgado.
   Leia e escolha pelo que a peça afirma. Sem julgado fixado, nenhuma data diverge.
 - **`numero_invalido`**: o dígito verificador do CNJ não fecha: erro de digitação da citação, não do acervo.
+- **`falta_o_tribunal`**: o número não diz de que corte é. Tire o tribunal do texto e confira de novo; se o texto não diz, a citação está incompleta.
 - **`nao_esta_no_acervo`**: com o `acervo` do tribunal (o período servido e quantos julgados ele tem no ano citado).
   Se a resposta pedir o tribunal, repita com ele. Não achar não diz nada sobre a citação quando a data fica fora do
   período ou antes do `desde` do `acervo` (o dia em que o acervo do tribunal começa; o `aviso` o diz): classifique como
@@ -68,8 +69,12 @@ Citação sem número, só com trecho: `buscar_julgados` no tribunal citado com 
 - **A proposição**: o julgado decide o que a peça diz
   que ele decide? A passagem é fundamento adotado, não alegação de parte, transcrição de outro julgado ou voto
   vencido? O resultado foi o mesmo (provido, desprovido, parcialmente)?
+- **De quem é a frase**: a que está numa ementa transcrita no voto é do julgado transcrito. Se a peça a dá como de quem a transcreve,
+  diverge. Vale também para o que você escreve: atribua ao julgado transcrito (ache-o com `conferir_citacoes` e leia-o) ou diga
+  "citado no" e o que você leu. Nas razões da parte, a citação é da parte, não do tribunal.
 - **O peso**: o tribunal conheceu e decidiu o mérito, ou não conheceu (reexame de prova, falta de
   prequestionamento)? Agravo que não conhece não sustenta a tese, e citá-lo como se sustentasse é divergência.
+  Diga o desfecho com a palavra do dispositivo: negar provimento ao agravo interno não é "não conhecer", mesmo quando a razão é um óbice.
 - **Súmula ou tema**: `consultar_precedentes` diz se consta no cadastro (`achou`, ou `nao_consta_no_cadastro` com o dia
   da cópia, `cadastro_em`, que não prova inexistência), a `tese`, a `situacao_fonte` com `situacao_desde` e as
   `suspensoes`. A peça que cita como vigente o que a fonte dá por cancelado, revisado ou superado diverge; a que cita tema
@@ -78,7 +83,9 @@ Citação sem número, só com trecho: `buscar_julgados` no tribunal citado com 
 
 ## 4. Entregue um quadro
 
-Uma linha por citação, nesta ordem de gravidade:
+Uma linha por citação, numerada, e uma situação só para cada uma, nesta ordem de gravidade: as que têm problema vêm primeiro. "Diverge" pede que o texto contrarie o que a peça **diz**: o
+julgado que confere e serve pouco (outro tipo de caso, fundamento lateral, peso menor) é "Confere", com a ressalva ao lado. Ao
+transcrever, entre aspas só o que foi copiado, letra por letra; mudou uma palavra, ainda que pela concordância, tire as aspas.
 
 | Situação | Quando |
 |---|---|
@@ -105,6 +112,9 @@ deixe outra mente conferir a peça sem o raciocínio de quem a escreveu: ela rec
 
 - Na conversa, todo julgado, tema ou súmula do Ives vai com `([Ives](link))`, nunca com id; nunca na peça ou na
   minuta; e uma linha com o link da pesquisa. Regra na skill `pesquisar-jurisprudencia`, "Na conversa, a marca do Ives com link".
-- Comece pelo resumo: quantas conferem, quantas divergem, quantas não foram achadas ou estão fora da cobertura.
+- Abra dizendo o que é mais grave e o que fazer com isso, pelo nome da citação e **sem número nenhum de quantas**: a conta feita antes do
+  quadro sai errada. Depois o quadro. **A contagem vai logo abaixo dele**, uma linha, lida das linhas numeradas: "Diverge: 1, 2 e 3 (três).
+  Não encontrado: 4 (uma). Confere: 5 a 9 (cinco). Total: nove." Não a repita em outro lugar.
+- O texto depois do quadro não muda a situação de nenhuma citação. Decida a situação antes de escrever a linha.
 - Toda chamada conta uma consulta; a que falha não conta. Cada `conferir_citacoes` e cada busca contam na cota, mesmo o lote em que
   nada foi achado. Pare de procurar uma citação depois de duas ou três buscas bem formuladas e registre "não encontrado".

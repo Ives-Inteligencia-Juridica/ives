@@ -15,7 +15,13 @@ O Ives liga o Claude ao direito brasileiro: jurisprudência dos tribunais, súmu
 
 ## Como usar
 
-Instale o plugin, entre na sua conta do Ives quando o Claude pedir e escreva o pedido como falaria com um colega:
+No Claude Code, instale com:
+
+```
+/plugin install ives --marketplace Ives-Inteligencia-Juridica/ives
+```
+
+Depois, entre na sua conta do Ives quando o Claude pedir e escreva o pedido como falaria com um colega:
 
 - "O TJSP tem dado dano moral em atraso de voo de umas 8 horas? Quero julgados recentes que eu possa citar."
 - "Confira as citações desta contestação."
