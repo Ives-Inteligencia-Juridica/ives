@@ -67,7 +67,7 @@ perguntar: o servidor registra as chamadas da conta, e é só isso que ele vê.
      recorrido" em primeiro grau, falta de documento que está juntado). É fato do processo, e o juiz decide o que fazer
      com ele.
 2. Para cada questão, `consultar_precedentes` com `consulta` nos termos do tribunal e `tribunais` (o do caso, o superior do
-   ramo e o STF). Numa chamada à parte, os números que as peças invocam, em `referencias`, até 20.
+   ramo e o STF). Depois, em `referencias`, até 20, a ficha dos que servirem e a dos números que as peças invocam.
 3. Ponha a `questao` de cada candidato ao lado da questão do processo.
    Tema com questão vizinha não é o tema do processo; diga o grau de aderência e o porquê.
 4. **Suspensão antes de tudo.** Para cada tema com `suspensoes`, compare o fato oficial com o processo:
